@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Last</string>
+    <string name="enter_number_of_items">Enter number of items</string>
+    <string name="submit">Submit</string>
+    <string name="item_text">Item %1$d</string>
+    <string name="you_clicked">You clicked %1$s</string>
+</resources>
